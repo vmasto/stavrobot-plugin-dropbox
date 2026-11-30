@@ -184,7 +184,7 @@ def test_upload_text_without_overwrite_autorenames(fake):
 
 
 def test_upload_file_with_overwrite(fake, tmp_path):
-    # The plugin-runner puts input files in OUTPUT_DIR, so the tool must remove them.
+    # Older plugin-runners put input files in OUTPUT_DIR, so the tool must remove them.
     dbx.OUTPUT_DIR.mkdir()
     source = dbx.OUTPUT_DIR / "photo.jpg"
     source.write_bytes(b"jpg")
